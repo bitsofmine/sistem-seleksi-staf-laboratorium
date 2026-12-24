@@ -1,0 +1,15 @@
+﻿# NetBeans private configuration
+/nbproject/private/
+
+# Build output
+/build/
+/dist/
+
+# Backup files
+*.bak
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
