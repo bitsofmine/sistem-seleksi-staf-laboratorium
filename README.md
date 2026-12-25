@@ -48,7 +48,7 @@ Aplikasi desktop berbasis Java Swing untuk membantu proses pengelolaan dan selek
 
 ## Identitas Pengembang
 
-- **Nama:** Fajar Dwi Saputra
+- **Nama:** bitsofmine
 - **Project:** Sistem Seleksi Staf Laboratorium
 - **Platform:** Desktop Application
 
