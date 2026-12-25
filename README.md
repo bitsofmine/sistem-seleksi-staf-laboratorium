@@ -226,4 +226,4 @@ Tabel menyimpan informasi:
 
 ---
 
-**Dikembangkan oleh Fajar Dwi Saputra.**
+**Dikembangkan oleh bitsofmine.**
